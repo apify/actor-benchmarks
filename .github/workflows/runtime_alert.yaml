@@ -9,6 +9,7 @@ jobs:
   runtime_alert:
     name: Benchmark runtime alert
     runs-on: ubuntu-latest
+    environment: benchmark
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4.4.0

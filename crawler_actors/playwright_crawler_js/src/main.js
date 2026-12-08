@@ -40,7 +40,7 @@ router.addDefaultHandler(async ({ request, enqueueLinks, page, log }) => {
 
 const crawler = new PlaywrightCrawler({
     maxRequestsPerCrawl,
-    autoscaledPoolOptions: { desiredConcurrency },
+    initialConcurrency: desiredConcurrency,
     proxyConfiguration: proxyConfigurationObj,
     requestHandler: router,
     launchContext: {

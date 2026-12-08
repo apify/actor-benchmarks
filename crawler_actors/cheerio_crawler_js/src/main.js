@@ -21,7 +21,7 @@ const proxyConfigurationObj = proxyConfiguration ? await Actor.createProxyConfig
 
 const crawler = new CheerioCrawler({
     maxRequestsPerCrawl,
-    autoscaledPoolOptions: { desiredConcurrency },
+    initialConcurrency: desiredConcurrency,
     proxyConfiguration: proxyConfigurationObj,
     async requestHandler({ enqueueLinks, request, $, log }) {
         log.info(`Processing ${request.url} ...`);

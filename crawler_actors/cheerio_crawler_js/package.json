@@ -4,11 +4,11 @@
 	"type": "module",
 	"description": "This is a boilerplate of an Apify actor.",
 	"engines": {
-		"node": ">=18.0.0"
+		"node": ">=22.15.0"
 	},
 	"dependencies": {
-		"apify": "^3.2.6",
-		"crawlee": "^3.11.5"
+		"apify": "^4.0.0",
+		"crawlee": "^4.0.0"
 	},
 	"devDependencies": {
 		"@apify/eslint-config": "^0.4.0",
